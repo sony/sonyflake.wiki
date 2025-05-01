@@ -1,5 +1,5 @@
 - Make bit assignment customizable
-  - bitsTime = 63 - BitsMachineID - BitsSequence
+  - BitsTime = 63 - BitsMachineID - BitsSequence
   - BitsMachineID > 0
   - BitsSequence > 0
   - BitsMachineID + BitsSequence < 32
