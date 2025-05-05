@@ -1,19 +1,19 @@
 - Make bit assignment customizable
-  - BitsTime = 63 - BitsMachineID - BitsSequence
-  - BitsMachineID > 0
+  - BitsTime = 63 - BitsSequence - BitsMachineID
   - BitsSequence > 0
-  - BitsMachineID + BitsSequence < 32
+  - BitsMachineID > 0
+  - BitsSequence + BitsMachineID < 32
 
 - Make the time unit customizable
 
 ```go
 type Settings struct {
-	StartTime      time.Time
+	BitsSequence   int
+	BitsMachineID  int
 	TimeUnit       time.Duration
+	StartTime      time.Time
 	MachineID      func() (int, error)
 	CheckMachineID func(int) bool
-	BitsMachineID  int
-	BitsSequence   int
 }
 ```
 
